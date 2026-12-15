@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Dot is a free assistant for Apple Silicon Macs. Text it on Telegram for reminders, routines and help with files.">
+  <title>Your Mac, one text away · Dot</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
+  <nav aria-label="Main"><a href="install.html">Install</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a class="small-button" href="#download">Get Dot <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main id="main" class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow"><span class="bead"></span> Free personal assistant for Mac</p>
+      <h1>Your Mac,<br><em>one text away.</em></h1>
+      <p class="lead">Message Dot on Telegram. It runs on your Mac, reads your files and keeps track of what’s next.</p>
+      <div class="actions">
+        <a class="button" href="#download">Get Dot for Mac <span aria-hidden="true">↓</span></a>
+        <a href="install.html">How to install <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="fine">Apple Silicon · macOS 15+ · Your own OpenAI API key</p>
+    </div>
+    <div class="hero-art"><div class="living" id="living" aria-hidden="true"><canvas aria-hidden="true"></canvas><div class="dot-fallback" aria-hidden="true"><i></i><b></b><b></b><b></b><b></b></div></div><p>Local by design <span>01 / Dot for Mac</span></p></div>
+  </section>
+  <section class="demo" aria-label="Dot in conversation">
+    <div><p class="eyebrow">One private chat</p><h2>Say it in a text.</h2></div>
+    <figure class="example" aria-label="Example conversation on Telegram">
+      <figcaption><span class="brand-dot" aria-hidden="true"></span> <strong>Dot</strong> <span>Telegram example</span></figcaption>
+      <div class="thread">
+        <p class="sent">What’s on my calendar this afternoon?</p>
+        <p class="received">Just your design review at 3 pm. You’re free after 4.</p>
+        <p class="sent">Remind me to send the slides 15 minutes before.</p>
+        <p class="received">I’ll remind you at 2:45 pm.</p>
+        <p class="later"><span>2:45 pm</span></p>
+        <p class="received alert"><b aria-hidden="true">✓</b> Time to send the slides.</p>
+      </div>
+    </figure>
+  </section>
+  <section class="features" aria-labelledby="examples">
+    <div>
+      <p class="eyebrow">Everyday requests</p>
+      <h2 id="examples">Just ask in chat.</h2>
+    </div>
+    <dl>
+      <dt>“Every morning, send me my plans.”</dt>
+      <dd>Set a one-off reminder or a routine that repeats.</dd>
+      <dt>“When is my assignment due?”</dt>
+      <dd>Connect your own Google project to use Gmail, Calendar, Drive and Classroom. Google is optional.</dd>
+      <dt>“Pull the main points out of this.”</dt>
+      <dd>Send a file or a voice note in Telegram. Dot can read or transcribe it and reply in the same chat.</dd>
+      <dt>“Show me what’s on my Mac.”</dt>
+      <dd>With your permission, Dot can see the screen, click and type. You can turn access off at any time.</dd>
+    </dl>
+  </section>
+  <section id="download" aria-labelledby="get">
+    <div class="release">
+      <p class="eyebrow">Free release candidate</p>
+      <h2 id="get">Dot for Mac</h2>
+      <a class="button" href="https://github.com/AbhikRao/dot-downloads/releases/download/v0.1.0/Dot-0.1.0.dmg" download>Download for Mac <span aria-hidden="true">↓</span></a>
+      <p class="fine">Version 0.1.0 · 222.3 MB · DMG · macOS preview</p>
+      <details><summary>SHA-256 checksum</summary><code>b57aeb9beeaed8ea2ffcbf76773f4a2188229455d3b4f44ae465e585e4ff7bd9</code></details>
+      <p class="fine">Windows version not available yet.</p>
+    </div>
+    <div class="release">
+      <h3>Before you download</h3>
+      <p>You’ll need an Apple Silicon Mac running macOS 15 or later and a Telegram account. Your Mac must be awake and online to reply.</p>
+      <p>Dot is free. You’ll need your own OpenAI API key. OpenAI bills API use separately from ChatGPT.</p>
+      <p>When the engine first starts after setup, Dot downloads a private browser from Google’s Chrome for Testing (about 106 MB on Mac). It reuses the checked copy. Sites Dot visits receive its web requests. You don’t need Chrome installed.</p>
+      <p>Dot isn’t notarized by Apple. Read the <a href="install.html">Open Anyway steps</a> before installing.</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
+  <nav aria-label="Footer"><a href="install.html">Install</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
+</footer>
+<script src="living.js" defer></script>
+</body>
+</html>

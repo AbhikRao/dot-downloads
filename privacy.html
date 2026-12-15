@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="What stays on your Mac, what Telegram and OpenAI receive, and when Dot contacts Google.">
+  <title>Privacy · Dot</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
+  <nav aria-label="Main"><a href="install.html">Install</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a class="small-button" href="index.html#download">Get Dot <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main id="main" class="wrap document">
+  <p class="eyebrow">Privacy</p>
+  <h1>Where your <em>data goes.</em></h1>
+  <p class="lead">Dot runs on your Mac. It never contacts a server to activate or verify your copy.</p>
+  <h2>On your Mac</h2>
+  <p>Dot keeps history, reminders, routines and files in Application Support until you remove them, and recent diagnostic logs in your Library folder. Telegram and OpenAI credentials, optional Google client details and the encryption key for local Google sign-in records are stored in the Mac Keychain. To remove the local data, quit Dot and delete its Application Support folder and its Keychain items. Uninstalling the app alone does not erase these records.</p>
+  <p>You choose whether Dot can use Reminders, see your screen or control your Mac. You can revoke these permissions in System Settings → Privacy &amp; Security.</p>
+  <h2>Telegram</h2>
+  <p>Your messages, attachments, voice notes and Dot’s replies pass through Telegram’s bot service. Use a private chat with your bot. Keep its token private.</p>
+  <h2>OpenAI</h2>
+  <p>Dot uses your own API key. OpenAI receives the request and context it needs to answer. That may include earlier messages, file contents, screenshots, Google results and tool output. Voice notes go to OpenAI for transcription, and spoken replies use its speech service.</p>
+  <p>Scheduled model checks are off by default. If you turn them on, they may send connected account data to OpenAI and incur API charges even when you’re not chatting. Ask Dot to turn off background checks at any time.</p>
+  <h2>Optional Google accounts</h2>
+  <p>Connecting your own OAuth client grants the permissions shown by Google, including reading and managing Gmail, Calendar, Tasks and Sheets, reading Drive and Classroom, and creating Drive files. Dot refreshes local copies of selected connected data while it runs. If you choose a Google Drive conversion, Dot asks before uploading to the named account and attempts to remove the temporary copy afterwards.</p>
+  <p>Use <code>/disconnectgoogle</code> followed by the account name in Telegram to remove its local sign-in, and revoke access in Google to invalidate it there. Telegram shares a location only when you send it. Dot saves the last point locally; use <code>/forgetlocation</code> to remove it. A precise location lookup asks before sending it to Google Maps.</p>
+  <h2>One-time browser download</h2>
+  <p>When the engine first starts after setup, Dot downloads a private browser from Google’s Chrome for Testing (about 106 MB on Mac). It reuses the checked copy. Sites Dot visits receive its web requests. You don’t need Chrome installed.</p>
+  <p>Questions? <a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></p>
+</main>
+<footer class="wrap">
+  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
+  <nav aria-label="Footer"><a href="install.html">Install</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
+</footer>
+</body>
+</html>
