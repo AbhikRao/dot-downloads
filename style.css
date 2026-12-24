@@ -267,6 +267,8 @@ html[data-os="mac"] .for-mac :is(h2,h3)::after,html[data-os="windows"] .for-wind
 .doc-page > .lead { margin-top:22px }
 .doc-page h2 { margin:80px 0 20px; font-size:clamp(27px,3.6vw,36px); letter-spacing:-.028em; line-height:1.15 }
 .doc-page h3 { margin:40px 0 10px }
+.doc-page .when { color:var(--muted); font-size:14px; margin-top:0 }
+.doc-page .when + h3 { margin-top:24px }
 .doc-page h2 + h3 { margin-top:0 }
 .doc-page p,.doc-page li { color:#d6cec5 }
 .doc-page .lead { color:var(--muted) }
