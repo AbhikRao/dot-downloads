@@ -176,6 +176,7 @@ function livingDot(stage) {
 
 const stage = document.getElementById('living');
 const scene = livingDot(stage);
+window.livingDot_ = scene; // site.js moves it along with the example chat
 if (scene) {
   stage.addEventListener('pointermove', e=>{
     const r=stage.getBoundingClientRect();

@@ -2,42 +2,84 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="referrer" content="no-referrer">
-  <meta name="description" content="What stays on your Mac, what Telegram and OpenAI receive, and when Dot contacts Google.">
   <title>Privacy · Dot</title>
+  <meta name="description" content="What stays on your Mac, what your chat app and the AI you choose receive, and what each connection you add can do.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0a0a">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dot">
+  <meta property="og:title" content="Privacy · Dot">
+  <meta property="og:description" content="What stays on your Mac, what your chat app and the AI you choose receive, and what each connection you add can do.">
+  <meta property="og:url" content="https://abhikrao.github.io/dot-downloads/privacy.html">
+  <meta property="og:image" content="https://abhikrao.github.io/dot-downloads/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://abhikrao.github.io/dot-downloads/privacy.html">
   <link rel="icon" href="favicon.png" type="image/png">
-<link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="touch.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top">
-  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
-  <nav aria-label="Main"><a href="install.html">Install</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a class="small-button" href="index.html#download">Get Dot <span aria-hidden="true">↓</span></a></nav>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="index.html"><span class="bead" aria-hidden="true"></span>Dot</a>
+    <nav class="links" aria-label="Main"><a href="index.html#computer">What it does</a><a href="safety.html">How it works</a><a href="install.html">Install</a><a href="help.html">Help</a></nav>
+    <a class="pill" href="download.html">Download</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="index.html#computer">What it does</a><a href="safety.html">How it works</a><a href="install.html">Install</a><a href="help.html">Help</a><a href="privacy.html" aria-current="page">Privacy</a></nav></details>
+  </div>
 </header>
-<main id="main" class="wrap document">
-  <p class="eyebrow">Privacy</p>
-  <h1>Where your <em>data goes.</em></h1>
+<main id="main" class="doc-page">
+  <h1>Where your data goes.</h1>
   <p class="lead">Dot runs on your Mac. It never contacts a server to activate or verify your copy.</p>
   <h2>On your Mac</h2>
-  <p>Dot keeps history, reminders, routines and files in Application Support until you remove them, and recent diagnostic logs in your Library folder. Telegram and OpenAI credentials, optional Google client details and the encryption key for local Google sign-in records are stored in the Mac Keychain. To remove the local data, quit Dot and delete its Application Support folder and its Keychain items. Uninstalling the app alone does not erase these records.</p>
-  <p>You choose whether Dot can use Reminders, see your screen or control your Mac. You can revoke these permissions in System Settings → Privacy &amp; Security.</p>
-  <h2>Telegram</h2>
-  <p>Your messages, attachments, voice notes and Dot’s replies pass through Telegram’s bot service. Use a private chat with your bot. Keep its token private.</p>
+  <p>Dot keeps your chat history, memory, reminders, routines and files in Application Support until you remove them, and recent logs in your Library folder. Your keys and the key that protects saved sign-ins are in the Mac Keychain; a ChatGPT sign-in is kept in Dot’s folder. To remove everything, quit Dot, delete its Application Support folder and delete “app.dot.mac” in Keychain Access. Moving the app to the Trash doesn’t remove these.</p>
+  <p>You choose whether Dot can open your folders, use Reminders and Notes, see your screen or control your Mac. You can take each one back in System Settings → Privacy &amp; Security.</p>
+  <h2>Your chat with Dot</h2>
+  <p>You text Dot on WhatsApp, iMessage (Mac) or Telegram; one is enough. Your messages, files and voice notes and Dot’s replies pass through the service you pick. Dot answers only you.</p>
+  <p><b>WhatsApp.</b> Dot has a WhatsApp number of its own, a second account that you set up and that Dot is linked to; you text it from your own WhatsApp. Dot’s link program passes Dot only your messages to that number. What anybody else writes there is not answered, and Dot keeps no words of it. It keeps what Dot sent for up to a week. WhatsApp links like this aren’t official, so there’s a small risk to Dot’s number.</p>
+  <p><b>iMessage.</b> A small helper called Dot Messages needs Full Disk Access to read Messages, and permission to send with the Messages app. macOS gives it that access as a whole, but it passes Dot only the one chat you pair, normally the chat with yourself. While you pair, it also checks new one-to-one messages for your code. It keeps the name of the paired chat in <code>~/Library/Messages/DotMessagesPairing.json</code>, and in Dot’s folder only fingerprints and times, no words. A file Dot sends is first copied to Pictures/Dot sent files and removed from there later. To end it, disconnect iMessage in Dot’s Settings and switch Dot Messages off in System Settings.</p>
+  <p><b>Telegram.</b> Messages pass through Telegram’s bot service, in your private chat with your own bot. Keep its token private.</p>
+  <h2>Which AI sees your requests</h2>
+  <p>You choose one of three: your ChatGPT account, your own OpenAI API key, or your own OpenRouter key. With ChatGPT or an OpenAI key, what this page says goes to OpenAI goes to OpenAI. With OpenRouter it goes to OpenRouter instead, which passes it on to the company that runs the model you picked, such as Anthropic for a Claude model or Google for a Gemini one.</p>
+  <h2>OpenRouter</h2>
+  <p>With an OpenRouter key, OpenRouter and the model’s provider receive your request and what Dot needs to answer it: earlier messages, its notes about you, and whatever it looks at for you, such as files, mail, web pages, chats, command results and, for a model that can see them, pictures. That includes background checks if you turn them on. A free model may be run by a company that keeps your requests and trains on them; OpenRouter only sends yours there if your settings allow that for free models. What each of them keeps, and whether providers may train on it, depends on <a href="https://openrouter.ai/settings/privacy">your OpenRouter privacy settings</a> and <a href="https://openrouter.ai/privacy">OpenRouter’s privacy policy</a>. When you save a key, Dot asks OpenRouter whether it works; Dot also reads OpenRouter’s public list of models, and asks what your key has spent when you send “usage”. OpenRouter bills you.</p>
   <h2>OpenAI</h2>
-  <p>Dot uses your own API key. OpenAI receives the request and context it needs to answer. That may include earlier messages, file contents, screenshots, Google results and tool output. Voice notes go to OpenAI for transcription, and spoken replies use its speech service.</p>
-  <p>Scheduled model checks are off by default. If you turn them on, they may send connected account data to OpenAI and incur API charges even when you’re not chatting. Ask Dot to turn off background checks at any time.</p>
-  <h2>Optional Google accounts</h2>
-  <p>Connecting your own OAuth client grants the permissions shown by Google, including reading and managing Gmail, Calendar, Tasks and Sheets, reading Drive and Classroom, and creating Drive files. Dot refreshes local copies of selected connected data while it runs. If you choose a Google Drive conversion, Dot asks before uploading to the named account and attempts to remove the temporary copy afterwards.</p>
-  <p>Use <code>/disconnectgoogle</code> followed by the account name in Telegram to remove its local sign-in, and revoke access in Google to invalidate it there. Telegram shares a location only when you send it. Dot saves the last point locally; use <code>/forgetlocation</code> to remove it. A precise location lookup asks before sending it to Google Maps.</p>
+  <p>Dot thinks with your ChatGPT account (free with any ChatGPT account, using OpenAI’s Codex sign-in) or with your own OpenAI API key. With a ChatGPT account, that account’s data settings apply. OpenAI receives your request and what Dot needs to answer it: earlier messages, its notes about you, and whatever it looks at for you, such as files, mail, web pages, chats, command results and pictures of your screen. With an OpenAI key, voice notes go to OpenAI to be written down and spoken replies use its speech service. Without a key, your Mac does both itself (hearing needs macOS 26 or later), and only the words go to OpenAI. When you save a key, Dot asks OpenAI one tiny question to check that it works.</p>
+  <p>Background checks of your mail, calendar and classes are off by default. If you turn them on, they send what they check to OpenAI, and use your allowance or cost money even when you’re not chatting. Ask Dot to turn them off at any time.</p>
+  <h2>Files and commands on your Mac</h2>
+  <p>When you ask, Dot finds and reads files and runs commands on your Mac. The first time, it asks you, and you can choose to always allow ordinary ones. Those run with limits: they can’t read keys, saved sign-ins or other apps’ private data. Deleting, installing, sending and changing settings always need your approval. The results Dot reads go to OpenAI as part of your request.</p>
+  <h2>Google accounts</h2>
+  <p>Google is optional. You connect it with a Google client of your own, made on one page at Google, so your data goes between Google and your Mac, not through us. The client stays on your Mac, locked together with the sign-in. Google shows you what you allow: reading and managing Gmail, Calendar, Tasks and Sheets, reading Drive and Classroom, and creating Drive files. Dot keeps copies of what it needs on your Mac. If a file can only be turned into a PDF by Google Drive, Dot asks before uploading it and then tries to remove the copy.</p>
+  <p>Send “disconnect google” and the account’s name to remove its sign-in from your Mac, and remove access in your Google account to end it there. Dot knows your location only when you share it in the chat, and keeps the last one; “forget location” removes it. Looking up a route or a place near you asks before sending it to Google Maps.</p>
+  <h2>GitHub</h2>
+  <p>If you connect GitHub, Dot can use every repository your sign-in can. A token you paste stays in the Keychain. A sign-in with a code is saved encrypted on your Mac. If you’re signed in with GitHub’s own command-line tool, Dot can use that without keeping a copy. Repositories you ask about are copied to Dot’s folder on your Mac, and what you ask about goes to OpenAI. Pushes, pull requests, merges, comments and other changes need your approval first. “disconnect my github” removes the sign-in from your Mac; revoke it on GitHub to end it there.</p>
+  <h2>WhatsApp, ChatGPT, claude.ai and coding chats</h2>
+  <p><b>Messaging people on WhatsApp.</b> If you link your own WhatsApp with “link my whatsapp” (this is apart from Dot’s number above), Dot’s separate WhatsApp link program (open source, GPL-3.0, included in the app) joins your WhatsApp as a linked device. Its keys stay on this Mac. Dot keeps contact names and numbers, group names and the ids it needs to send, and the messages it sent for you, for 30 days. It doesn’t store or read other messages unless you switch that on.</p>
+  <p><b>Reading your WhatsApp chats</b> is off until you say YES when Dot asks in your chat. While it is off, the link program passes no message on. While it is on, it passes Dot the words of your chats with people and groups, and only the kind and caption of pictures, voice notes and files. Dot keeps them on your computer for 30 days, and may ask your phone for earlier messages of a chat you ask about. It never takes status posts, broadcasts, channels, view-once or disappearing messages, or your chat with Dot. What Dot reads to answer you goes to the AI you chose, other people’s messages too. “stop reading my whatsapp” switches it off and deletes what was kept; unlinking does too. What Dot already read to answer you stays in your conversation history with it.</p>
+  <p>Every message Dot sends needs your approval and goes from your number, so WhatsApp and the recipient see it as yours. WhatsApp doesn’t officially allow this kind of link for personal numbers, and there’s a small risk WhatsApp limits a number that uses it. “unlink my whatsapp”, or removing Dot under WhatsApp → Linked devices, ends it.</p>
+  <p><b>ChatGPT and claude.ai.</b> If you send “connect my chatgpt” or “connect my claude”, you sign in in a Google Chrome window on your Mac, on a Chrome profile kept for Dot; Dot never sees your password. When you ask, Dot uses that profile in a hidden Chrome window to list, read and send in your chats. While it runs, other programs on this Mac could connect to that window’s local debugging port. The chats you ask about go to OpenAI as part of your request. “disconnect my chatgpt” deletes the profile. If you send Dot the ZIP file of a ChatGPT export, it keeps those chats on your Mac and searches them when you ask.</p>
+  <p><b>Claude Code and Codex.</b> If you use them on your Mac, Dot can read those chats when you ask (your prompts and the written replies; secrets are hidden) and send prompts to them with your own sign-in and plan. What you ask about goes to OpenAI as part of your request. Prompts need your approval, unless you wrote the words yourself.</p>
+  <h2>Feedback you send us</h2>
+  <p>Nothing about you or your chats comes to us by itself. If you text Dot “feedback”, or ask it to tell us about a problem, it writes a short report and shows you exactly what would leave your computer: your words or its summary, a report number, Dot’s version, your system’s version, which chat and AI you use, how long the last answer took and the kinds of error Dot had lately, and a way to reach you only if you give one. It is sent only after you answer YES, to a Google Form of Dot’s maker, so it passes through Google and only the maker reads the answers. If there is no internet, it is kept on your computer and tried again for up to a week.</p>
   <h2>One-time browser download</h2>
   <p>When the engine first starts after setup, Dot downloads a private browser from Google’s Chrome for Testing (about 106 MB on Mac). It reuses the checked copy. Sites Dot visits receive its web requests. You don’t need Chrome installed.</p>
   <p>Questions? <a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></p>
 </main>
-<footer class="wrap">
-  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
-  <nav aria-label="Footer"><a href="install.html">Install</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <nav aria-label="Product"><p>Dot</p><a href="index.html">Overview</a><a href="safety.html">How it works and safety</a><a href="download.html">Download</a><a href="news.html">What’s new</a></nav>
+      <nav aria-label="Help"><p>Help</p><a href="install.html">Install guide</a><a href="help.html">Questions</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
+      <nav aria-label="Legal"><p>Legal</p><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div>
+    <p class="legal">Dot is a free app for Mac. It is not made or endorsed by Apple, Google, Meta, Microsoft, OpenAI, OpenRouter, Anthropic or Telegram.</p>
+  </div>
 </footer>
 </body>
 </html>

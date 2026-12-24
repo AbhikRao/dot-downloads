@@ -2,86 +2,291 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Dot is a free assistant for Apple Silicon Macs. Text it on Telegram for reminders, routines and help with files.">
   <title>Your Mac, one text away · Dot</title>
+  <meta name="description" content="Dot is a free assistant for Mac. Text it from your phone and it gets things done on your Mac.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0a0a">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dot">
+  <meta property="og:title" content="Your Mac, one text away · Dot">
+  <meta property="og:description" content="Dot is a free assistant for Mac. Text it from your phone and it gets things done on your Mac.">
+  <meta property="og:url" content="https://abhikrao.github.io/dot-downloads/">
+  <meta property="og:image" content="https://abhikrao.github.io/dot-downloads/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://abhikrao.github.io/dot-downloads/">
   <link rel="icon" href="favicon.png" type="image/png">
-<link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="touch.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="living.js" defer></script>
+  <script src="site.js" defer></script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top">
-  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
-  <nav aria-label="Main"><a href="install.html">Install</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a class="small-button" href="#download">Get Dot <span aria-hidden="true">↓</span></a></nav>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="index.html"><span class="bead" aria-hidden="true"></span>Dot</a>
+    <nav class="links" aria-label="Main"><a href="index.html#computer">What it does</a><a href="safety.html">How it works</a><a href="install.html">Install</a><a href="help.html">Help</a></nav>
+    <a class="pill" href="download.html">Download</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="index.html#computer">What it does</a><a href="safety.html">How it works</a><a href="install.html">Install</a><a href="help.html">Help</a><a href="privacy.html">Privacy</a></nav></details>
+  </div>
 </header>
-<main id="main" class="wrap">
-  <section class="hero">
-    <div>
-      <p class="eyebrow"><span class="bead"></span> Free personal assistant for Mac</p>
-      <h1>Your Mac,<br><em>one text away.</em></h1>
-      <p class="lead">Message Dot on Telegram. It runs on your Mac, reads your files and keeps track of what’s next.</p>
-      <div class="actions">
-        <a class="button" href="#download">Get Dot for Mac <span aria-hidden="true">↓</span></a>
-        <a href="install.html">How to install <span aria-hidden="true">↗</span></a>
-      </div>
-      <p class="fine">Apple Silicon · macOS 15+ · Your own OpenAI API key</p>
+<main id="main">
+
+  <section class="hero wrap" aria-labelledby="top">
+    <h1 id="top">Your Mac, <br>one text away.</h1>
+    <p class="lead">Text Dot like a friend. It gets things done on your Mac.</p>
+    <p class="actions"><a class="button" href="download.html">Download free</a><a class="more" href="#computer">See what it does</a></p>
+
+    <div class="scene" data-scene>
+      <figure class="phone" aria-label="Example chat on a phone">
+        <div class="screen">
+          <span class="island" aria-hidden="true"></span>
+          <p class="chat-head"><span class="bead" aria-hidden="true"></span><b>Dot</b></p>
+          <div class="thread">
+            <p class="m me" data-at="500">Find the lease and send it to me</p>
+            <p class="m them file" data-at="3400"><span class="doc" aria-hidden="true"></span><span><b>Lease.pdf</b><small>PDF</small></span></p>
+            <p class="m them" data-at="4000">Here it is. It was in Documents.</p>
+            <p class="m me" data-at="6200">Remind me Friday at 9 to sign it</p>
+            <p class="m them" data-at="7900">Done. Friday at 9:00.</p>
+          </div>
+        </div>
+      </figure>
+      <figure class="computer" aria-label="The same moment on the computer">
+        <div class="lid">
+          <div class="display">
+            <div class="living" id="living" aria-hidden="true"><canvas></canvas><div class="dot-fallback"><i></i><b></b><b></b><b></b><b></b></div></div>
+            <p class="status"><span data-state="0">Waiting for a text</span><span data-state="1">Looking in Documents</span><span data-state="2">Sending Lease.pdf</span><span data-state="3" class="on">Reminder set for Friday</span></p>
+          </div>
+        </div>
+        <div class="base" aria-hidden="true"></div>
+        <figcaption>Your Mac, at home</figcaption>
+      </figure>
+      <i class="packet" aria-hidden="true"></i>
     </div>
-    <div class="hero-art"><div class="living" id="living" aria-hidden="true"><canvas aria-hidden="true"></canvas><div class="dot-fallback" aria-hidden="true"><i></i><b></b><b></b><b></b><b></b></div></div><p>Local by design <span>01 / Dot for Mac</span></p></div>
+    <p class="scene-controls"><button type="button" class="textbutton" data-pause hidden>Pause</button></p>
   </section>
-  <section class="demo" aria-label="Dot in conversation">
-    <div><p class="eyebrow">One private chat</p><h2>Say it in a text.</h2></div>
-    <figure class="example" aria-label="Example conversation on Telegram">
-      <figcaption><span class="brand-dot" aria-hidden="true"></span> <strong>Dot</strong> <span>Telegram example</span></figcaption>
-      <div class="thread">
-        <p class="sent">What’s on my calendar this afternoon?</p>
-        <p class="received">Just your design review at 3 pm. You’re free after 4.</p>
-        <p class="sent">Remind me to send the slides 15 minutes before.</p>
-        <p class="received">I’ll remind you at 2:45 pm.</p>
-        <p class="later"><span>2:45 pm</span></p>
-        <p class="received alert"><b aria-hidden="true">✓</b> Time to send the slides.</p>
-      </div>
-    </figure>
-  </section>
-  <section class="features" aria-labelledby="examples">
-    <div>
-      <p class="eyebrow">Everyday requests</p>
-      <h2 id="examples">Just ask in chat.</h2>
+
+  <section class="chapter" id="chats" aria-labelledby="chats-h">
+    <div class="wrap head reveal">
+      <p class="kicker">Your chat app</p>
+      <h2 id="chats-h">Text it where you already are.</h2>
+      <p class="lead">WhatsApp, iMessage or Telegram. One is enough.</p>
     </div>
-    <dl>
-      <dt>“Every morning, send me my plans.”</dt>
-      <dd>Set a one-off reminder or a routine that repeats.</dd>
-      <dt>“When is my assignment due?”</dt>
-      <dd>Connect your own Google project to use Gmail, Calendar, Drive and Classroom. Google is optional.</dd>
-      <dt>“Pull the main points out of this.”</dt>
-      <dd>Send a file or a voice note in Telegram. Dot can read or transcribe it and reply in the same chat.</dd>
-      <dt>“Show me what’s on my Mac.”</dt>
-      <dd>With your permission, Dot can see the screen, click and type. You can turn access off at any time.</dd>
+    <div class="wrap trio">
+      <article class="reveal">
+        <div class="mini" aria-hidden="true"><p class="chat-head"><span class="bead"></span><b>Dot</b></p><p class="m me">What’s on today?</p><p class="m them">Design review at 3. Free after 4.</p></div>
+        <h3>WhatsApp</h3>
+        <p>Dot is a contact with a number of its own, so it needs a second number, such as a second SIM.</p>
+        <p class="note">This isn’t an official WhatsApp link, so there’s a small risk to the numbers you link.</p>
+      </article>
+      <article class="reveal">
+        <div class="mini" aria-hidden="true"><p class="chat-head"><span class="bead you"></span><b>You</b></p><p class="m me">Remind me at 6 to call Sam</p><p class="m them">Dot: Done, 6:00 today.</p></div>
+        <h3>iMessage</h3>
+        <p>Text yourself and Dot answers there. Mac only.</p>
+        <p class="note">A small helper needs Full Disk Access to read Messages. It passes Dot the one chat you pair.</p>
+      </article>
+      <article class="reveal">
+        <div class="mini" aria-hidden="true"><p class="chat-head"><span class="bead"></span><b>Dot</b></p><p class="m me voice"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p><p class="m them">Added milk and eggs to your list.</p></div>
+        <h3>Telegram</h3>
+        <p>Your own private bot. You make it once and paste its token into Dot.</p>
+        <p class="note">In any of the three you can send a voice note instead of typing.</p>
+      </article>
+    </div>
+    <p class="wrap small center">Without an OpenAI key your Mac needs macOS 26 to hear voice notes.</p>
+  </section>
+
+  <section class="chapter code" id="code" aria-labelledby="code-h">
+    <div class="wrap head reveal">
+      <p class="kicker">Claude Code and Codex</p>
+      <h2 id="code-h">Steer your code from the sofa.</h2>
+      <p class="lead">Ask what a coding chat is doing. Send it the next step. Hear what came back.</p>
+    </div>
+    <div class="wrap pair">
+      <figure class="window term stagger reveal" aria-label="Example: a coding chat on the computer">
+        <figcaption><i></i><i></i><i></i><span>website · coding chat</span></figcaption>
+        <div class="lines">
+          <p class="from">From your phone</p>
+          <p>fix the footer on small screens</p>
+          <p class="dim">Reading style.css</p>
+          <p class="dim">Editing the footer</p>
+          <p>The footer now stacks on phones.</p>
+        </div>
+      </figure>
+      <figure class="bubbles stagger reveal" aria-label="The same exchange in your chat">
+        <p class="m me">Tell the website chat: fix the footer on small screens</p>
+        <p class="m them">Sent. I’ll tell you what comes back.</p>
+        <p class="m them">It’s done. The footer now stacks on phones.</p>
+      </figure>
+    </div>
+    <p class="wrap small center reveal">Uses the Claude Code or Codex already on your Mac, with your own sign-in and plan. Connect GitHub and Dot can also read, push and open pull requests, after your yes.</p>
+  </section>
+
+  <section class="chapter" id="computer" aria-labelledby="computer-h">
+    <div class="wrap head reveal">
+      <p class="kicker">On your Mac</p>
+      <h2 id="computer-h">It works where your things are.</h2>
+    </div>
+    <div class="wrap story" data-story>
+      <div class="beat">
+        <div class="words on"><h3>Files</h3><p>Ask for a document, or for a messy folder to be tidied. It asks before it deletes or installs anything.</p></div>
+        <figure class="shot window on" role="img" aria-label="A folder window with the file that was asked for, highlighted">
+          <figcaption><i></i><i></i><i></i><span>Documents</span></figcaption>
+          <ul class="rows"><li><span class="doc"></span>Insurance.pdf</li><li class="hit"><span class="doc"></span>Lease.pdf<em>sent to your phone</em></li><li><span class="doc"></span>Packing list.txt</li><li><span class="doc"></span>Tickets.pdf</li></ul>
+        </figure>
+      </div>
+      <div class="beat">
+        <div class="words"><h3>Reminders and Notes</h3><p>On a Mac, they go straight into Apple’s Reminders and Notes, in your own lists.</p></div>
+        <figure class="shot window" role="img" aria-label="A reminders list with three items, and a note with a packing list">
+          <figcaption><i></i><i></i><i></i><span>Reminders and Notes</span></figcaption>
+          <ul class="rows checks"><li><span class="ring"></span>Sign the lease<em>Friday 9:00</em></li><li><span class="ring"></span>Call Sam<em>Today 18:00</em></li><li><span class="ring"></span>Water the plants<em>Sunday</em></li></ul>
+          <div class="notepad"><p>Notes</p><b>Packing list</b><span>Passport, charger, the blue jacket</span></div>
+        </figure>
+      </div>
+      <div class="beat">
+        <div class="words"><h3>The screen</h3><p>If you allow it, Dot can see a Mac’s screen, click and type. You can take that back at any time.</p></div>
+        <figure class="shot window" role="img" aria-label="A form on the screen with a pointer about to press a button">
+          <figcaption><i></i><i></i><i></i><span>Your screen</span></figcaption>
+          <div class="form"><p>Name<span>Sam Tester</span></p><p>Date<span>Friday</span></p><b>Save</b><i class="pointer"></i></div>
+        </figure>
+      </div>
+      <div class="beat">
+        <div class="words"><h3>The web</h3><p>It has a private browser of its own, signed in nowhere, for looking things up and using pages.</p></div>
+        <figure class="shot window" role="img" aria-label="A browser window showing opening hours that were looked up">
+          <figcaption><i></i><i></i><i></i><span>Private browser</span></figcaption>
+          <div class="page"><p class="address">city library opening hours</p><h4>City Library</h4><p class="bar1"></p><p class="bar2"></p><p class="found">Saturday 10:00 to 16:00</p><p class="bar1"></p></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="day" aria-labelledby="day-h">
+    <div class="wrap head reveal">
+      <p class="kicker">Mail, calendar, Classroom</p>
+      <h2 id="day-h">Your day, in one message.</h2>
+      <p class="lead">Connect Google if you like: one page at Google, one file, in Dot’s Settings.</p>
+    </div>
+    <div class="wrap">
+      <figure class="brief stagger reveal" aria-label="Example: a morning message from your assistant">
+        <p class="when">Every day at 8:00</p>
+        <p><b>Good morning, Sam.</b></p>
+        <p><span>Calendar</span>Design review at 3. Free after 4.</p>
+        <p><span>Mail</span>Ravi needs an answer about Saturday.</p>
+        <p><span>Classroom</span>Your history essay is due Friday.</p>
+      </figure>
+      <p class="small center reveal">Also Tasks, Drive and Sheets. Sending mail always asks first.</p>
+    </div>
+  </section>
+
+  <section class="chapter cream" id="asks" aria-labelledby="asks-h">
+    <div class="wrap head reveal">
+      <p class="kicker">Safety</p>
+      <h2 id="asks-h">It asks first.</h2>
+      <p class="lead">Before it sends, deletes, installs or changes a setting, Dot asks you. Try it.</p>
+    </div>
+    <div class="wrap ask reveal" data-ask>
+      <p class="m them">Send this to Sam?<br>“Running 10 minutes late.”</p>
+      <p class="choices"><button type="button" data-answer="yes" disabled>YES</button><button type="button" data-answer="no" disabled>NO</button></p>
+      <div class="said" role="status"></div>
+    </div>
+    <p class="wrap center"><a class="more" href="safety.html">How it keeps you safe</a></p>
+  </section>
+
+  <section class="chapter free" id="free" aria-labelledby="free-h">
+    <div class="wrap head">
+      <p class="kicker">The price</p>
+      <h2 id="free-h" class="huge">Free.</h2>
+      <p class="lead reveal">The app costs nothing. It thinks with any ChatGPT account, also a free one, and shares that account’s limit.</p>
+    </div>
+    <div class="wrap duo reveal">
+      <div><h3>Your ChatGPT account</h3><p>Sign in once. Nothing to pay for the app.</p></div>
+      <div><h3>Or a key of your own</h3><p>An OpenAI key, or an OpenRouter key for Claude, Gemini and other models. They bill you for what you use.</p></div>
+    </div>
+  </section>
+
+  <section class="chapter" id="more" aria-labelledby="more-h">
+    <div class="wrap head reveal">
+      <p class="kicker">And more</p>
+      <h2 id="more-h">Just ask.</h2>
+    </div>
+    <dl class="wrap asks">
+      <div class="reveal"><dt>“Every morning, send me my plans.”</dt><dd>One-off reminders and routines that repeat.</dd></div>
+      <div class="reveal"><dt>“Text Sam I’m running late.”</dt><dd>Link your own WhatsApp and it messages people, after your yes. It reads your chats only if you switch that on. It’s not an official link, so there’s a small risk to your number.</dd></div>
+      <div class="reveal"><dt>“What did I ask ChatGPT about my essay?”</dt><dd>Connect your ChatGPT or claude.ai once. Needs Google Chrome.</dd></div>
+      <div class="reveal"><dt>“Pull the main points out of this.”</dt><dd>Send a file or a photo in the chat.</dd></div>
     </dl>
   </section>
-  <section id="download" aria-labelledby="get">
-    <div class="release">
-      <p class="eyebrow">Free release candidate</p>
-      <h2 id="get">Dot for Mac</h2>
-      <a class="button" href="https://github.com/AbhikRao/dot-downloads/releases/download/v0.1.0/Dot-0.1.0.dmg" download>Download for Mac <span aria-hidden="true">↓</span></a>
-      <p class="fine">Version 0.1.0 · 222.3 MB · DMG · macOS preview</p>
-      <details><summary>SHA-256 checksum</summary><code>b57aeb9beeaed8ea2ffcbf76773f4a2188229455d3b4f44ae465e585e4ff7bd9</code></details>
-      <p class="fine">Windows version not available yet.</p>
+
+  <section class="chapter" id="setup" aria-labelledby="setup-h">
+    <div class="wrap head reveal">
+      <p class="kicker">Setup</p>
+      <h2 id="setup-h">Three steps. Then say hi.</h2>
     </div>
-    <div class="release">
-      <h3>Before you download</h3>
-      <p>You’ll need an Apple Silicon Mac running macOS 15 or later and a Telegram account. Your Mac must be awake and online to reply.</p>
-      <p>Dot is free. You’ll need your own OpenAI API key. OpenAI bills API use separately from ChatGPT.</p>
-      <p>When the engine first starts after setup, Dot downloads a private browser from Google’s Chrome for Testing (about 106 MB on Mac). It reuses the checked copy. Sites Dot visits receive its web requests. You don’t need Chrome installed.</p>
-      <p>Dot isn’t notarized by Apple. Read the <a href="install.html">Open Anyway steps</a> before installing.</p>
+    <ol class="wrap steps">
+      <li class="reveal">
+        <div class="setup-win" role="img" aria-label="Setup step 1: a window asking what to call you, filled in with Sam">
+          <p class="bar3"><span class="bead"></span>Dot<i class="now"></i><i></i><i></i></p>
+          <p class="q">What should Dot call you?</p>
+          <p class="field">Sam</p>
+          <p class="go">Start</p>
+        </div>
+        <h3>Your name</h3><p>So it knows what to call you.</p>
+      </li>
+      <li class="reveal">
+        <div class="setup-win" role="img" aria-label="Setup step 2: a window with a Continue with ChatGPT button and a link for other ways">
+          <p class="bar3"><span class="bead"></span>Dot<i></i><i class="now"></i><i></i></p>
+          <p class="q">Connect ChatGPT</p>
+          <p class="help">Dot thinks with your ChatGPT account and shares its limit.</p>
+          <p class="go">Continue with ChatGPT</p>
+          <p class="alt">Other ways</p>
+        </div>
+        <h3>Your AI</h3><p>Sign in with ChatGPT, or use a key.</p>
+      </li>
+      <li class="reveal">
+        <div class="setup-win" role="img" aria-label="Setup step 3: a window asking where you want to text it, with WhatsApp, iMessage and Telegram">
+          <p class="bar3"><span class="bead"></span>Dot<i></i><i></i><i class="now"></i></p>
+          <p class="q">Where do you want to text Dot?</p>
+          <p class="opt">WhatsApp</p><p class="opt">iMessage</p><p class="opt">Telegram</p>
+        </div>
+        <h3>Your chat</h3><p>Pick one. More can be added later.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="chapter get" id="download" aria-labelledby="get-h">
+    <div class="wrap head reveal">
+      <span class="orb" aria-hidden="true"></span>
+      <h2 id="get-h">Get Dot.</h2>
+      <p class="lead">Free for Mac.</p>
     </div>
+    <p class="wrap phone-note">Dot runs on your computer, not on your phone. Open this page there, or send yourself the link.</p>
+    <div class="wrap platforms">
+      <div class="platform for-mac">
+        <h3>Mac</h3>
+        <p class="req">Apple Silicon · macOS 15 or later</p>
+        <p><a class="button" href="https://github.com/AbhikRao/dot-downloads/releases/download/v0.1.15/Dot-0.1.15.dmg" download>Download for Mac</a></p>
+        <p class="small">Version 0.1.15 · 234.7 MB</p>
+      </div>
+    </div>
+    <p class="wrap small center">Windows version not available yet.</p>
+    <p class="wrap small center">Your Mac has to be on and online for Dot to answer. <a href="download.html">Before you download</a> · <a href="install.html">How to install</a></p>
+    <p class="wrap center share"><button type="button" class="button ghost" data-share="https://abhikrao.github.io/dot-downloads/" data-title="Dot" data-text="Your Mac, one text away." hidden>Send to a friend</button><span role="status"></span></p>
+    <noscript><p class="wrap small center">To send it to a friend, copy this address: https://abhikrao.github.io/dot-downloads/</p></noscript>
   </section>
 </main>
-<footer class="wrap">
-  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
-  <nav aria-label="Footer"><a href="install.html">Install</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <nav aria-label="Product"><p>Dot</p><a href="index.html" aria-current="page">Overview</a><a href="safety.html">How it works and safety</a><a href="download.html">Download</a><a href="news.html">What’s new</a></nav>
+      <nav aria-label="Help"><p>Help</p><a href="install.html">Install guide</a><a href="help.html">Questions</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
+      <nav aria-label="Legal"><p>Legal</p><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div>
+    <p class="legal">Dot is a free app for Mac. It is not made or endorsed by Apple, Google, Meta, Microsoft, OpenAI, OpenRouter, Anthropic or Telegram.</p>
+  </div>
 </footer>
-<script src="living.js" defer></script>
 </body>
 </html>

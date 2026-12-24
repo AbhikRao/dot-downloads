@@ -2,56 +2,114 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <title>Install · Dot</title>
+  <meta name="description" content="Download, open and set up Dot on Mac, step by step.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0a0a">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Download, open and set up Dot on an Apple Silicon Mac with macOS 15 or later.">
-  <title>Install Dot for Mac · Dot</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dot">
+  <meta property="og:title" content="Install · Dot">
+  <meta property="og:description" content="Download, open and set up Dot on Mac, step by step.">
+  <meta property="og:url" content="https://abhikrao.github.io/dot-downloads/install.html">
+  <meta property="og:image" content="https://abhikrao.github.io/dot-downloads/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://abhikrao.github.io/dot-downloads/install.html">
   <link rel="icon" href="favicon.png" type="image/png">
-<link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="touch.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top">
-  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
-  <nav aria-label="Main"><a href="install.html" aria-current="page">Install</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a class="small-button" href="index.html#download">Get Dot <span aria-hidden="true">↓</span></a></nav>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="index.html"><span class="bead" aria-hidden="true"></span>Dot</a>
+    <nav class="links" aria-label="Main"><a href="index.html#computer">What it does</a><a href="safety.html">How it works</a><a href="install.html" aria-current="page">Install</a><a href="help.html">Help</a></nav>
+    <a class="pill" href="download.html">Download</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="index.html#computer">What it does</a><a href="safety.html">How it works</a><a href="install.html" aria-current="page">Install</a><a href="help.html">Help</a><a href="privacy.html">Privacy</a></nav></details>
+  </div>
 </header>
-<main id="main" class="wrap document">
-  <p class="eyebrow">Installation guide</p>
-  <h1>Install Dot <em>on Mac.</em></h1>
-  <p class="lead">You’ll need an Apple Silicon Mac with macOS 15 or later. Check Apple menu → About This Mac.</p>
-  <p>Have your Telegram account and <a href="https://platform.openai.com/api-keys">OpenAI API key</a> ready. OpenAI bills API use separately.</p>
-  <p>When the engine first starts after setup, Dot downloads a private browser from Google’s Chrome for Testing (about 106 MB on Mac). It reuses the checked copy. Sites Dot visits receive its web requests. You don’t need Chrome installed.</p>
-  <h2 class="install-step"><span class="step-dot step-1" aria-hidden="true"></span><span>1. Copy Dot to Applications</span></h2>
+<main id="main" class="doc-page">
+
+  <h1>Install Dot.</h1>
+  <p class="lead">Three short questions, then say hi.</p>
+  <p>You’ll need an Apple Silicon Mac with macOS 15 or later. Have a ChatGPT account ready (a free one works), or an <a href="https://platform.openai.com/api-keys">OpenAI API key</a>. A key needs at least $5 of <a href="https://platform.openai.com/settings/organization/billing">credit</a>; a ChatGPT plan doesn’t cover it. An <a href="https://openrouter.ai/keys">OpenRouter key</a> with some credit works too, for Claude, Gemini and other models. You also need WhatsApp, iMessage (Mac) or Telegram. One is enough.</p>
+
+  <h2 id="copy">1. Copy Dot to Applications</h2>
   <ol>
-    <li>Get the official <a href="index.html#download">Dot download</a>. Only continue if you trust the source.</li>
+    <li>Get the official <a href="download.html">Dot download</a>. Only continue if you trust the source.</li>
     <li>Open the DMG. Drag Dot into Applications, then eject the disk image.</li>
     <li>Open Applications and double-click Dot.</li>
   </ol>
-  <h2 class="install-step"><span class="step-dot step-2" aria-hidden="true"></span><span>2. Open it for the first time</span></h2>
-  <p>Dot is ad-hoc signed and hasn’t been notarized by Apple. macOS may say Apple couldn’t verify the app or check it for malicious software.</p>
+  <figure class="draw">
+    <div class="drag" role="img" aria-label="Drag Dot onto the Applications folder"><span class="app"><b></b>Dot</span><span class="arrow">→</span><span class="folder"><b></b>Applications</span></div>
+    <figcaption>A drawing of the disk image’s window.</figcaption>
+  </figure>
+
+  <h2 id="open">2. Open it for the first time</h2>
+  <p>Dot hasn’t been notarized by Apple. macOS may say Apple couldn’t verify the app or check it for malicious software.</p>
   <ol>
     <li>Click <strong>Done</strong> on that warning.</li>
+  </ol>
+  <figure class="draw">
+    <div class="dialog" role="img" aria-label="The warning: press Done, not Move to Trash"><p><b>“Dot” was not opened</b></p><p>Apple could not check it for malicious software.</p><div class="btns"><span class="press">Done</span><span>Move to Trash</span></div></div>
+    <figcaption>A drawing. The words on your Mac may differ a little.</figcaption>
+  </figure>
+  <ol start="2">
     <li>Open <strong>System Settings → Privacy &amp; Security</strong>.</li>
     <li>Scroll to Security. Find the message about Dot and click <strong>Open Anyway</strong>.</li>
     <li>Confirm with your Mac password or Touch ID if asked, then click <strong>Open</strong>.</li>
   </ol>
-  <aside>If macOS reports damage or malware, stop. If Open Anyway is missing, try opening the installed app again. A managed Mac may block it. Contact <a href="https://github.com/AbhikRao/dot-downloads/issues">support</a> if you’re stuck.</aside>
-  <h2 class="install-step"><span class="step-dot step-3" aria-hidden="true"></span><span>3. Connect your accounts</span></h2>
+  <figure class="draw">
+    <div class="dialog wide" role="img" aria-label="Privacy and Security, under Security: press Open Anyway"><p><b>Security</b></p><p>“Dot” was blocked to protect your Mac.</p><div class="btns"><span class="press">Open Anyway</span></div></div>
+    <figcaption>A drawing of the line to look for in Privacy &amp; Security.</figcaption>
+  </figure>
+  <aside><p>If macOS reports damage or malware, stop. If Open Anyway is missing, try opening the installed app again. A managed Mac may block it. Contact <a href="https://github.com/AbhikRao/dot-downloads/issues">support</a> if you’re stuck.</p></aside>
+
+  <h2 id="setup">3. Set up: three short steps</h2>
   <ol>
-    <li>Choose your name, time zone and texting style.</li>
-    <li>Paste your OpenAI key into Dot on your Mac. Never send keys in Telegram.</li>
-    <li>Open <a href="https://t.me/BotFather">@BotFather</a>, send <code>/newbot</code> and follow the prompts. Paste the bot token into Dot.</li>
-    <li>Use Dot’s pairing link, press <strong>Start</strong> in Telegram, and confirm the account shown in Dot.</li>
-    <li>Choose any optional Mac permissions and whether to start at login. Click <strong>Finish setup</strong>.</li>
+    <li>Say what Dot should call you.</li>
+    <li>Click <strong>Continue with ChatGPT</strong> and sign in. It’s free with any ChatGPT account and shares that account’s limit. No account yet? Make one first. Or use your own OpenAI key, or an OpenRouter key for any model, under <strong>Other ways</strong>. Never send keys in a chat.</li>
+    <li>Pick where you want to text Dot.</li>
   </ol>
-  <h2 class="install-step"><span class="step-dot step-4" aria-hidden="true"></span><span>4. Say hello</span></h2>
-  <p>Try “Remind me in five minutes to stretch.” Leave your Mac awake and online. Open Dot in the menu bar for settings and status.</p>
-  <p>Google is optional and needs your own Google Cloud OAuth client. <a href="privacy.html">See what data goes where</a>.</p>
+  <h3>WhatsApp</h3>
+  <p>Dot needs its own WhatsApp number, not yours. A second SIM works, for example in WhatsApp Business on the same phone. Scan the code on screen with the WhatsApp that has Dot’s number (Settings → Linked devices → Link a device). Then say hi from your own WhatsApp: scan the second code with your phone’s camera and press send. Save the number as a contact. WhatsApp links like this aren’t official, so there’s a small risk to Dot’s number.</p>
+  <h3>iMessage (Mac)</h3>
+  <p>Turn on the switch for <strong>Dot Messages</strong> under Full Disk Access, then send the code Dot shows to yourself in Messages. If macOS asks whether Dot Messages may control Messages, allow it.</p>
+  <h3>Telegram</h3>
+  <p>Open <a href="https://t.me/BotFather">@BotFather</a>, send <code>/newbot</code> and paste the bot token into Dot. Press <strong>Open Telegram</strong>, then <strong>Start</strong>, and confirm it’s you.</p>
+  <p>Click <strong>Finish</strong>. Dot starts when you log in unless you untick that box. Mail and calendar, GitHub and your ChatGPT and Claude chats are added later in Settings: open Dot again. Mac permissions are asked for when Dot first needs one.</p>
+
+  <h2 id="hello">4. Say hello</h2>
+  <p>Try “Remind me in five minutes to stretch.” Leave your Mac on and online. While it’s plugged in, Dot keeps it awake; the screen still turns off. Open Dot in the menu bar for settings and status, or open the app again.</p>
+  <p>When the engine first starts after setup, Dot downloads a private browser from Google’s Chrome for Testing (about 106 MB on Mac). It reuses the checked copy. Sites Dot visits receive its web requests. You don’t need Chrome installed.</p>
+  <p>Messaging people on WhatsApp, your ChatGPT chats, claude.ai, GitHub, coding chats and Google are optional: Dot’s settings show how to connect each one under Connections. <a href="privacy.html">See what data goes where</a>.</p>
+
+  <h2 id="update">Updating</h2>
+  <p>Quit Dot, then replace it in Applications with the new version. Your settings, chats and connections stay. After every update your Mac asks for your password once before Dot may use its saved keys: type it and choose <strong>Always Allow</strong>. It may also ask again for permissions you use.</p>
+  <figure class="draw">
+    <div class="dialog" role="img" aria-label="The password question after an update: type your password and press Always Allow"><p><b>Dot wants to use its saved keys</b></p><p>Enter your Mac password.</p><div class="btns"><span class="press">Always Allow</span><span>Deny</span><span>Allow</span></div></div>
+    <figcaption>A drawing of the question after an update.</figcaption>
+  </figure>
+
+  <h2 id="feedback">Something wrong, or an idea?</h2>
+  <p>Text Dot “feedback”, or say “send this as feedback” right after the problem. Dot shows you exactly what it would send, and sends it only after your YES. <a href="privacy.html">What is in it</a>.</p>
+
 </main>
-<footer class="wrap">
-  <a class="brand" href="index.html" aria-label="Dot home"><span class="brand-dot" aria-hidden="true"></span>Dot</a>
-  <nav aria-label="Footer"><a href="install.html" aria-current="page">Install</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <nav aria-label="Product"><p>Dot</p><a href="index.html">Overview</a><a href="safety.html">How it works and safety</a><a href="download.html">Download</a><a href="news.html">What’s new</a></nav>
+      <nav aria-label="Help"><p>Help</p><a href="install.html" aria-current="page">Install guide</a><a href="help.html">Questions</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
+      <nav aria-label="Legal"><p>Legal</p><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div>
+    <p class="legal">Dot is a free app for Mac. It is not made or endorsed by Apple, Google, Meta, Microsoft, OpenAI, OpenRouter, Anthropic or Telegram.</p>
+  </div>
 </footer>
 </body>
 </html>
