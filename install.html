@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>Install · Dot</title>
-  <meta name="description" content="Download, open and set up Dot on Mac, step by step.">
+  <meta name="description" content="Download, open and set up Dot on Mac and Windows, step by step.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="color-scheme" content="dark">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dot">
   <meta property="og:title" content="Install · Dot">
-  <meta property="og:description" content="Download, open and set up Dot on Mac, step by step.">
+  <meta property="og:description" content="Download, open and set up Dot on Mac and Windows, step by step.">
   <meta property="og:url" content="https://abhikrao.github.io/dot-downloads/install.html">
   <meta property="og:image" content="https://abhikrao.github.io/dot-downloads/share.png">
   <meta property="og:image:width" content="1200">
@@ -38,6 +38,7 @@
 
   <h1>Install Dot.</h1>
   <p class="lead">Three short questions, then say hi.</p>
+  <p>On a PC? Start with <a href="#windows">the steps for Windows</a>.</p>
   <p>You’ll need an Apple Silicon Mac with macOS 15 or later. Have a ChatGPT account ready (a free one works), or an <a href="https://platform.openai.com/api-keys">OpenAI API key</a>. A key needs at least $5 of <a href="https://platform.openai.com/settings/organization/billing">credit</a>; a ChatGPT plan doesn’t cover it. An <a href="https://openrouter.ai/keys">OpenRouter key</a> with some credit works too, for Claude, Gemini and other models. You also need WhatsApp, iMessage (Mac) or Telegram. One is enough.</p>
 
   <h2 id="copy">1. Copy Dot to Applications</h2>
@@ -100,6 +101,20 @@
   <h2 id="feedback">Something wrong, or an idea?</h2>
   <p>Text Dot “feedback”, or say “send this as feedback” right after the problem. Dot shows you exactly what it would send, and sends it only after your YES. <a href="privacy.html">What is in it</a>.</p>
 
+  <h2 id="windows">On Windows</h2>
+  <p>You’ll need a PC with Windows 11, or with Windows 10 (22H2) and an Intel or AMD processor.</p>
+  <ol>
+    <li>Get the official <a href="download.html">Dot download for Windows</a>. Right-click the ZIP, choose <strong>Extract All</strong>, and pick a folder that can stay, such as a new one called Dot in your user folder. Don’t use Documents or the Desktop: on many PCs OneDrive copies everything there to the cloud, and Dot is large.</li>
+    <li>Open the new folder and double-click <strong>Dot</strong>. Dot isn’t signed, so Windows may say it protected your PC: click <strong>More info</strong>, then <strong>Run anyway</strong>. If it says that <strong>Smart App Control</strong> blocked Dot, there is no such button: on that PC Windows only runs signed apps, so Dot can’t run there. If Windows reports a virus, stop.</li>
+  </ol>
+  <figure class="draw">
+    <div class="dialog wide" role="img" aria-label="The Windows warning: press More info, then Run anyway"><p><b>Windows protected your PC</b></p><p>An app that isn’t signed was stopped from starting.</p><p><span class="link">More info</span></p><div class="btns"><span class="press">Run anyway</span><span>Don’t run</span></div></div>
+    <figcaption>A drawing. “Run anyway” appears after you click “More info”.</figcaption>
+  </figure>
+  <ol start="3">
+    <li>Connect your accounts and say hello as described above (steps 3 and 4): continue with ChatGPT or paste a key, then pick WhatsApp (scan the QR code) or Telegram. iMessage is only on the Mac, and voice notes on a PC need an OpenAI key. Dot’s icon is next to the clock; it may be behind the ^ arrow.</li>
+  </ol>
+  <p>To update, quit Dot, extract the new version and open it. Your settings, chats and connections stay.</p>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -108,7 +123,7 @@
       <nav aria-label="Help"><p>Help</p><a href="install.html" aria-current="page">Install guide</a><a href="help.html">Questions</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
       <nav aria-label="Legal"><p>Legal</p><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
     </div>
-    <p class="legal">Dot is a free app for Mac. It is not made or endorsed by Apple, Google, Meta, Microsoft, OpenAI, OpenRouter, Anthropic or Telegram.</p>
+    <p class="legal">Dot is a free app for Mac and Windows. It is not made or endorsed by Apple, Google, Meta, Microsoft, OpenAI, OpenRouter, Anthropic or Telegram.</p>
   </div>
 </footer>
 </body>

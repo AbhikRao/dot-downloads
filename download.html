@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>Download · Dot</title>
-  <meta name="description" content="Download Dot, a free assistant for Mac: what you need, the file’s size and version, and how to check it.">
+  <meta name="description" content="Download Dot, a free assistant for Mac and Windows: what you need, the file’s size and version, and how to check it.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="color-scheme" content="dark">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dot">
   <meta property="og:title" content="Download · Dot">
-  <meta property="og:description" content="Download Dot, a free assistant for Mac: what you need, the file’s size and version, and how to check it.">
+  <meta property="og:description" content="Download Dot, a free assistant for Mac and Windows: what you need, the file’s size and version, and how to check it.">
   <meta property="og:url" content="https://abhikrao.github.io/dot-downloads/download.html">
   <meta property="og:image" content="https://abhikrao.github.io/dot-downloads/share.png">
   <meta property="og:image:width" content="1200">
@@ -37,7 +37,7 @@
 <main id="main" class="doc-page">
 
   <h1>Download Dot.</h1>
-  <p class="lead">Free for Mac. Version 0.1.15, a preview.</p>
+  <p class="lead">Free for Mac and Windows. Version 0.1.15, a preview.</p>
   <p class="phone-note">Dot runs on your computer, not on your phone. Open this page there, or send yourself the link below.</p>
 
   <div class="platforms">
@@ -47,14 +47,20 @@
       <p><a class="button" href="https://github.com/AbhikRao/dot-downloads/releases/download/v0.1.15/Dot-0.1.15.dmg" download>Download for Mac</a></p>
       <p class="small">DMG · 234.7 MB</p>
     </div>
+    <div class="platform for-windows">
+      <h2 id="windows">Windows</h2>
+      <p class="req">Windows 11, or 10 (22H2)</p>
+      <p><a class="button" href="https://github.com/AbhikRao/dot-downloads/releases/download/v0.1.15/Dot-0.1.15-win-x64.zip" download>Download for Windows</a></p>
+      <p class="small">ZIP · 291.0 MB</p>
+    </div>
   </div>
-  <p class="small center">Windows version not available yet.</p>
-  <p class="share"><button type="button" class="button ghost" data-share="https://abhikrao.github.io/dot-downloads/" data-title="Dot" data-text="Your Mac, one text away." hidden>Send to a friend</button><span role="status"></span></p>
+  <p class="share"><button type="button" class="button ghost" data-share="https://abhikrao.github.io/dot-downloads/" data-title="Dot" data-text="Your computer, one text away." hidden>Send to a friend</button><span role="status"></span></p>
   <noscript><p class="small center">To send it to a friend, copy this address: https://abhikrao.github.io/dot-downloads/</p></noscript>
 
   <h2 id="need">What you need</h2>
   <ul>
     <li>A Mac with Apple Silicon and macOS 15 or later. Check Apple menu → About This Mac.</li>
+    <li>Or a PC with Windows 11, or with Windows 10 (22H2) and an Intel or AMD processor.</li>
     <li>One of WhatsApp, iMessage (Mac) or Telegram.</li>
     <li>For WhatsApp, a second number for Dot, for example a second SIM in WhatsApp Business on the same phone.</li>
     <li>A ChatGPT account (a free one works), or your own <a href="https://platform.openai.com/api-keys">OpenAI</a> or <a href="https://openrouter.ai/keys">OpenRouter</a> key. With a key, they bill you for what Dot uses.</li>
@@ -64,6 +70,8 @@
 
   <h2 id="warning">Your computer will warn you</h2>
   <p><b>Mac.</b> Dot isn’t notarized by Apple, so macOS stops it the first time. The <a href="install.html#open">Open Anyway steps</a> show what to click.</p>
+  <p><b>Windows.</b> Dot isn’t signed, so Windows warns you the first time. The <a href="install.html#windows">steps for Windows</a> show what to click. A PC with Smart App Control turned on won’t run Dot (look in Windows Security → App &amp; browser control).</p>
+  <p>The Windows version is new. So far it has only been tested by script, with stand-ins for every account.</p>
   <p>Only continue if you got the file from this page. If your computer reports damage or malware, stop.</p>
 
   <h2 id="check">Check the file</h2>
@@ -72,6 +80,10 @@
   <p><code class="sum" id="sum-mac">ca5a2c843438ee722a4ebd3eeedf5a2367ac9d9e357ef748f15b2a0e03e558cd</code></p>
   <p class="copyline"><button type="button" class="textbutton" data-copy="sum-mac" hidden>Copy the Mac fingerprint</button></p>
   <p>In Terminal: <code>shasum -a 256 ~/Downloads/Dot-0.1.15.dmg</code></p>
+  <h3>Dot-0.1.15-win-x64.zip</h3>
+  <p><code class="sum" id="sum-windows">71fa30b45fbe3d46f27addabb55f69d5d6bd33239cfe8f6b65a5da5ad39b8e5b</code></p>
+  <p class="copyline"><button type="button" class="textbutton" data-copy="sum-windows" hidden>Copy the Windows fingerprint</button></p>
+  <p>In PowerShell: <code>Get-FileHash $HOME\Downloads\Dot-0.1.15-win-x64.zip</code></p>
 
   <h2>Next</h2>
   <p><a class="more" href="install.html">Install it</a></p>
@@ -83,7 +95,7 @@
       <nav aria-label="Help"><p>Help</p><a href="install.html">Install guide</a><a href="help.html">Questions</a><a href="https://github.com/AbhikRao/dot-downloads/issues">Support</a></nav>
       <nav aria-label="Legal"><p>Legal</p><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
     </div>
-    <p class="legal">Dot is a free app for Mac. It is not made or endorsed by Apple, Google, Meta, Microsoft, OpenAI, OpenRouter, Anthropic or Telegram.</p>
+    <p class="legal">Dot is a free app for Mac and Windows. It is not made or endorsed by Apple, Google, Meta, Microsoft, OpenAI, OpenRouter, Anthropic or Telegram.</p>
   </div>
 </footer>
 </body>
