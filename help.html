@@ -38,6 +38,7 @@
 
   <h1>Questions.</h1>
   <p class="lead">Short answers. Ask anything else at <a href="https://github.com/AbhikRao/dot-downloads/issues">support</a>.</p>
+  <p><b>On Windows for now.</b> This page describes version 0.1.20. Windows still has 0.1.19 and gets the new one soon. “Something isn’t working?”, moving your data and “Delete everything and start over” come there with it.</p>
   <div class="faq">
     <h2 id="start">Before you start</h2>
     <details>
@@ -69,6 +70,10 @@
     <details>
       <summary>Can anyone else text it?</summary>
       <div><p>No. It answers only you.</p></div>
+    </details>
+    <details>
+      <summary>Why does it ask before opening some web addresses?</summary>
+      <div><p>An address can carry your words to whoever runs the site, and a page or a mail can try to talk the AI into that. So Dot opens addresses you gave it or it was shown, and asks about one it put together itself. Say NO if it holds something private.</p></div>
     </details>
     <details>
       <summary>Can it use sites I’m signed in to?</summary>
@@ -107,10 +112,19 @@
       <div><p>No. Dot gets them by itself and puts them in when it isn’t busy. Text it “version” or “check for updates”. If a new version doesn’t work, Dot goes back to the one before by itself. You can switch updating off under <strong>This computer</strong> in its settings. <a href="install.html#update">More about updating</a>.</p></div>
     </details>
 
+    <details>
+      <summary>How do I move to a new computer?</summary>
+      <div><p>On the old one open Settings → About you → <strong>Take my data along</strong>, choose a password and save the file. It is in Downloads. Copy it to the new computer, and there choose <strong>I have a file from my old computer</strong> on the first screen, or <strong>Put my data in</strong> under Settings → About you. Sign-ins, linked accounts, chats, downloads and projects aren’t in it, so connect those again. Routines and page watchers stay off until you say yes in the chat.</p></div>
+    </details>
+
     <h2 id="remove">Removing it</h2>
     <details>
+      <summary>How do I delete everything and start over?</summary>
+      <div><p>Open Settings → About you → <strong>Delete everything and start over</strong> and type DELETE. Dot removes its data, logs and keys, signs out of ChatGPT, WhatsApp and Google, disconnects iMessage, and opens at its first screen. GitHub is only forgotten on your computer: to end its access, remove Dot’s token or app in your GitHub settings. Messages, mail and files elsewhere on your computer stay.</p></div>
+    </details>
+    <details>
       <summary>How do I remove it from a Mac?</summary>
-      <div><ol><li>In Dot, turn off start at login, then quit it.</li><li>Move Dot from Applications to the Trash.</li><li>To erase your data too, delete the <code>Dot</code> folders in <code>~/Library/Application Support</code> and <code>~/Library/Logs</code>, and “app.dot.mac” in Keychain Access.</li><li>If you used iMessage, switch Dot Messages off under Full Disk Access.</li><li>Remove Dot under Linked devices in any WhatsApp you linked.</li></ol></div>
+      <div><ol><li>In Dot, turn off start at login, then quit it.</li><li>Move Dot from Applications to the Trash.</li><li>To erase your data too, first use <strong>Delete everything and start over</strong> in its settings, or delete the <code>Dot</code> folders in <code>~/Library/Application Support</code> and <code>~/Library/Logs</code>, and “app.dot.mac” in Keychain Access.</li><li>If you used iMessage, switch Dot Messages off under Full Disk Access.</li><li>Remove Dot under Linked devices in any WhatsApp you linked.</li></ol></div>
     </details>
     <details>
       <summary>How do I uninstall Dot from a PC?</summary>

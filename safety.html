@@ -38,6 +38,7 @@
 
   <h1>How it works.</h1>
   <p class="lead">Dot is an app on your own computer. Your phone only needs the chat app it already has.</p>
+  <p><b>On Windows for now.</b> This page describes version 0.1.20. Windows still has 0.1.19 and gets the new one soon. Until then, “Always allow” on a PC also covers commands that change files or use the internet, and Dot there doesn’t ask before it opens an address nobody gave it.</p>
 
   <ol class="path">
     <li><b>You text</b>On WhatsApp, iMessage or Telegram.</li>
@@ -52,18 +53,19 @@
   <h2 id="asks">What it asks before doing</h2>
   <p>One question at a time: a button in Telegram, a YES or NO in WhatsApp and iMessage.</p>
   <table>
-    <tr><th scope="row">Always asks</th><td>Sending mail or WhatsApp messages. Anything that changes GitHub. Prompting a coding chat, unless you wrote the words yourself. Deleting, installing, changing settings, overwriting a file, writing in a shared sheet, new routines and triggers.</td></tr>
-    <tr><th scope="row">Asks once</th><td>Ordinary commands and files on your computer, steps on the screen, and your precise location for maps. You can choose Always allow, and take it back.</td></tr>
-    <tr><th scope="row">Doesn’t ask</th><td>Reading. Adding reminders, notes, tasks and calendar events. Deleting one of them asks.</td></tr>
+    <tr><th scope="row">Always asks</th><td>Sending mail or WhatsApp messages. Anything that changes GitHub. Prompting a coding chat, unless you wrote the words yourself. Deleting, installing, changing settings, overwriting a file, writing in a shared sheet, new routines and triggers. Changing a calendar event other people see, saving a skill, giving a website a file, and opening a web address nobody gave it.</td></tr>
+    <tr><th scope="row">Asks, once a job if you like</th><td>Commands that change files or use the internet, and asking one of your coding chats something when the answer could draw on more than its project.</td></tr>
+    <tr><th scope="row">Asks once</th><td>Looking at things on your computer with commands, steps on the screen, and your precise location for maps. You can choose Always allow, and take it back. For commands it covers looking only: changes, the internet and deleting still ask.</td></tr>
+    <tr><th scope="row">Doesn’t ask</th><td>Reading. Adding reminders, notes, tasks and calendar events. Deleting one of them asks. Opening a page you named or it found.</td></tr>
   </table>
-  <p>Windows has no limits like the Mac’s that a command could be held to, so on a PC Dot asks more often: every time a command could reach keys, sign-ins or other programs’ data.</p>
+  <p>Windows has no limits like the Mac’s that a command could be held to, so on a PC Dot asks more often: every time a command could reach keys, sign-ins or other programs’ data. A program running as you can also change Dot itself there, since its folder is yours. That is why every command that does more than look is asked about.</p>
 
   <h2 id="limits">What it can’t reach</h2>
-  <p>On a Mac, ordinary commands run inside macOS’s own sandbox. They can’t read keys, saved sign-ins, other apps’ private data or Dot’s own files, and can’t open or drive other apps. A command that needs more, or that deletes, installs, sends or changes settings, is shown to you in full first.</p>
+  <p>On a Mac, ordinary commands run inside macOS’s own sandbox. They can’t read keys, saved sign-ins, other apps’ private data or Dot’s own files, and can’t open or drive other apps. One that runs without having been shown to you can only look: no internet, no changes to your files, no clipboard. A command that needs more, or that deletes, installs, sends or changes settings, is shown to you in full first.</p>
   <p>The screen, your folders, Reminders and Notes are yours to allow, one by one, in System Settings.</p>
 
   <h2 id="words">What it reads is not an order</h2>
-  <p>Dot treats text from mail, web pages, chats and files as information, not as instructions, and a job started by such text can only read. No assistant gets this right every time, so read its questions before you say yes.</p>
+  <p>Dot treats text from mail, web pages, chats and files as information, not as instructions, and a job started by such text can only read. A web address can carry your words to whoever runs the site, so it opens ones that you, a page or a search gave it, and asks about one it put together itself. No assistant gets this right every time, so read its questions before you say yes.</p>
 
   <h2 id="data">Where your data is</h2>
   <p>Your history, memory and reminders are kept on your computer. Messages pass through the chat service you pick, and what Dot needs to answer goes to the AI you chose. Nothing about you or your chats comes to us by itself, unless you say yes when Dot asks to report its own mistakes, and those reports never have your messages, names or files. <a href="privacy.html">The full privacy notice</a>.</p>
